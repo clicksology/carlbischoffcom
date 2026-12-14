@@ -34,10 +34,11 @@ for (const file of walk(pagesDir).filter((f) => f.endsWith(".html"))) {
     .replace("{{title}}", () => meta.title || "Carl Bischoff")
     .replace("{{description}}", () => meta.description || "")
     .replace("{{robots}}", () => (meta.noindex ? '<meta name="robots" content="noindex">\n' : ""))
-    .replace("{{header}}", () => nav)
+    .replace("{{extra}}", () => (meta.css ? `<link rel="stylesheet" href="${meta.css}">\n` : ""))
+    .replace("{{header}}", () => (meta.layout === "landing" || meta.header === "none" ? "" : nav))
     .replace("{{hero}}", () => (meta.hero ? `<section class="band"><h1>${meta.hero}</h1></section>` : ""))
     .replace("{{content}}", () => content.trim())
-    .replace("{{footer}}", () => footer);
+    .replace("{{footer}}", () => (meta.layout === "landing" || meta.footer === "none" ? "" : footer));
 
   const out = rel === "index.html" ? path.join(dist, "index.html")
     : rel.endsWith("/index.html") ? path.join(dist, rel)
