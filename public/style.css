@@ -58,3 +58,14 @@ cite{display:block;font-style:normal;font-weight:700;margin-top:8px;font-size:1r
  .menu-toggle:checked~nav{display:block}
  .bar{position:relative}
 }
+
+.post-list{list-style:none;padding:0;margin:0}
+.post-list li{margin:0 0 32px;padding-bottom:32px;border-bottom:1px solid #e3e3e3}
+.post-list h2{margin:0 0 .2em;font-size:1.6rem}
+.post-list h2 a{color:var(--ink);text-decoration:none}
+.post-list h2 a:hover{color:var(--blue-dark)}
+.meta{font-size:.95rem;color:#666;margin:0 0 .8em}
+.policy h2{font-size:1.5rem}
+.policy h3{font-size:1.15rem;margin-top:1.6em}
+.site-footer nav{margin-bottom:.6em}
+.site-footer nav a{margin:0 10px}
