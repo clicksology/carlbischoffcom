@@ -69,3 +69,5 @@ cite{display:block;font-style:normal;font-weight:700;margin-top:8px;font-size:1r
 .policy h3{font-size:1.15rem;margin-top:1.6em}
 .site-footer nav{margin-bottom:.6em}
 .site-footer nav a{margin:0 10px}
+
+.post-img{display:block;width:100%;height:auto;border-radius:4px;margin:0 0 1.2em}
